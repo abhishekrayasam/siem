@@ -1,0 +1,5 @@
+{
+  "name": "Security Incident Correlation Dashboard",
+  "description": "An application that integrates security alerts from various sources, correlates them into actionable incidents, and uses AI to provide summaries and recommended actions for a consolidated view of enterprise security and risk.",
+  "requestFramePermissions": []
+}
